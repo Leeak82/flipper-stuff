@@ -2,7 +2,7 @@
 
 Made by UR2EZ.
 
-Flipper Zero apps. Source only — no .fap binaries in this repo. Build each one, then copy the .fap to the Flipper.
+Flipper Zero apps. Source only — no .fap binaries in this repo. Each app folder also has a prebuilt `.fap.txt` (base64). To install one without building: download the `.fap.txt`, run `base64 -d blue_scan.fap.txt > blue_scan.fap`, then copy the .fap to the Flipper.
 
 ## Scanner
 
@@ -12,7 +12,7 @@ Flipper Zero apps. Source only — no .fap binaries in this repo. Build each one
 ## Vehicle
 
 - UR2EZ OBD v1.0 — OBD diagnostics, 81 toggleable items, misfires, DTC, clear codes. `vehicle/ur2ez-obd/`
-- UR2EZ CAN v1.0 — CAN switches with live button editing, window motor test. `vehicle/ur2ez-can/`
+- UR2EZ CAN v1.1 — CAN switches with live button editing, window motor test. Switch Test: press a button, see what it does, label it. `vehicle/ur2ez-can/`
 - UR2EZ Key v1.0 — Back up your own car fob and garage remote. `vehicle/ur2ez-key/`
 - Mikey2 v1.1 — Add a key with a dealer PIN, ON/OFF, no brute-force. `vehicle/mikey2/`
 
