@@ -2,7 +2,7 @@
 
 Made by UR2EZ.
 
-Flipper Zero apps. Source only — no .fap binaries in this repo. Each app folder also has a prebuilt `.fap.txt` (base64). To install one without building: download the `.fap.txt`, run `base64 -d blue_scan.fap.txt > blue_scan.fap`, then copy the .fap to the Flipper.
+Flipper Zero apps. Prebuilt .fap files are in the [v1.0 Release](https://github.com/Leeak82/flipper-stuff/releases/tag/v1.0) — download and copy to the Flipper, or build from source.
 
 ## Scanner
 
