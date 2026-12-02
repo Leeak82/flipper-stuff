@@ -1,0 +1,27 @@
+App(
+    appid="ur2ez_hub",
+    name="UR2EZ Hub",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="ur2ez_hub_app",
+    requires=[
+        "gui",
+    ],
+    stack_size=8192,
+    sources=[
+        "ur2ez_hub.c",
+        "hub_logic.c",
+        "obd_gauges.c",
+        "obd_logic.c",
+        "can_switches.c",
+        "can_logic.c",
+        "key_backup.c",
+        "key_logic.c",
+        "immo.c",
+        "immo_logic.c",
+    ],
+    fap_icon="ur2ez_hub_10px.png",
+    fap_category="Tools",
+    fap_author="UR2EZ",
+    fap_version="1.0",
+    fap_description="Four vehicle tools in one app, made by UR2EZ: OBD Gauges live diagnostics (81 toggleable PIDs, Sensor Health, misfire, DTCs, readiness, odometer + sale sheet), CAN Switches comfort switches (listen-only by default, live button edit, window motor + switch test), Key Backup for your own fob/remote (live rename), Immobilizer / Add Key with a dealer-issued PIN (OFF by default, no guessing, no bypass). One global Beep setting, one module at a time, nothing runs in the background. OBD/CAN need CAN on the port (US 2006+) - a 2003 Ram is PCI, no CAN. Not tested on live hardware yet - use Demo modes first.",
+)

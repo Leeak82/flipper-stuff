@@ -1,0 +1,19 @@
+App(
+    appid="blue_scan",
+    name="BlueScan",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="blue_scan_app",
+    requires=[
+        "gui",
+    ],
+    stack_size=4096,
+    sources=[
+        "blue_scan.c",
+        "blue_scan_logic.c",
+    ],
+    fap_icon="blue_scan_10px.png",
+    fap_category="Sub-GHz",
+    fap_author="Anthony Lee",
+    fap_version="1.5",
+    fap_description="Passive radar-detector-style scanner for gov / sub-GHz activity. Sweeps 315, 380-420, 433.92, 450-520 UHF incl. 470-520 T-band, 700, 800 and 900 MHz, Sweep or Hop order, shows signal strength as proximity (Far / Signal / Warm / Hot / Very Close) plus a rough range estimate in feet/miles (5W handheld reference, INT/EXT antenna scale). v1.4 adds a Beep: ON/OFF menu item (same setting as Long OK mute) — Beep OFF silences all Scan/Tune beeps, vibration still works. v1.3 adds Tune mode: park on any frequency in 300-928 MHz with 10 kHz / 100 kHz / 1 MHz / 10 MHz steps and OK lock. v1.2 fixes the Peak display (was -120 dBm, now per-pass). v1.1 tested on real hardware. Receive / RSSI only - never transmits.",
+)

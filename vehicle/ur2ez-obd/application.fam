@@ -1,0 +1,21 @@
+App(
+    appid="ur2ez_obd",
+    name="UR2EZ OBD",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="ur2ez_obd_app",
+    requires=[
+        "gui",
+    ],
+    stack_size=4096,
+    sources=[
+        "main.c",
+        "obd_gauges.c",
+        "obd_logic.c",
+        "hub_logic.c",
+    ],
+    fap_icon="ur2ez_obd_10px.png",
+    fap_category="GPIO",
+    fap_author="UR2EZ",
+    fap_version="1.0",
+    fap_description="UR2EZ OBD live diagnostics, made by UR2EZ: 81 toggleable PIDs, live gauges with sparklines, misfire Mode $06, DTCs confirmed/pending/permanent + Clear Codes Mode $04, Sensor Health GOOD/BAD, readiness, Mode 06/09, odometer + Sale Sheet, Custom PID slot, Demo mode. ELM327 UART (GPIO 13/14). CAN 2006+ only - a 2003 Ram is PCI, no CAN. Not tested on live hardware yet - use Demo mode first.",
+)

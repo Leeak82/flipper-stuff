@@ -1,0 +1,19 @@
+App(
+    appid="freq_id",
+    name="FreqID",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="freq_id_app",
+    requires=[
+        "gui",
+    ],
+    stack_size=4096,
+    sources=[
+        "freq_id.c",
+        "freq_id_logic.c",
+    ],
+    fap_icon="freq_id_10px.png",
+    fap_category="Sub-GHz",
+    fap_author="LeeAK907",
+    fap_version="1.2",
+    fap_description="Passive live frequency analysis for Flipper Zero: sweeps 300-928 MHz incl. 470-520 MHz UHF T-band, measures RSSI over time per frequency (burst pattern, duty cycle, bandwidth), and shows a live best-guess device type with confidence — key fob, garage remote, TPMS, weather sensor, public safety / P25, ISM / LoRa. User-pickable scan ranges (per-band toggles, presets, custom range). Receive / RSSI only - never transmits. A guess is a guess: frequency + RSSI + pattern cannot definitively identify a device. Built by LeeAK907.",
+)

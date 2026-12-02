@@ -1,0 +1,12 @@
+# Build artefacts — the built .fap is NOT committed; it goes on the
+# GitHub Release as an asset. Source + README + LICENSE + tests only.
+dist/
+*.fap
+.ufbt/
+build/
+
+# Editor / OS noise
+.DS_Store
+.vscode/
+__pycache__/
+*.pyc

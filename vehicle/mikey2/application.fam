@@ -1,0 +1,21 @@
+App(
+    appid="mikey2",
+    name="Mikey2",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="mikey2_app",
+    requires=[
+        "gui",
+    ],
+    stack_size=8192,
+    sources=[
+        "main.c",
+        "mikey2.c",
+        "mikey2_logic.c",
+        "hub_logic.c",
+    ],
+    fap_icon="mikey2_10px.png",
+    fap_category="GPIO",
+    fap_author="UR2EZ",
+    fap_version="1.1",
+    fap_description="Mikey2 / Add Key with a dealer-issued PIN for a vehicle you own. OFF by default (turn ON once, with a warning). PIN is 4-6 digits, masked, never logged, never a default. No guessing, no bypass, no brute force - 3 wrong PINs = 1-hour SKIM lockout. ELM327 UART. Not tested on live hardware yet - use Demo mode first.",
+)

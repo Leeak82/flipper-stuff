@@ -1,0 +1,21 @@
+App(
+    appid="ur2ez_key",
+    name="UR2EZ Key",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="ur2ez_key_app",
+    requires=[
+        "gui",
+    ],
+    stack_size=4096,
+    sources=[
+        "main.c",
+        "key_backup.c",
+        "key_logic.c",
+        "hub_logic.c",
+    ],
+    fap_icon="ur2ez_key_10px.png",
+    fap_category="Sub-GHz",
+    fap_author="UR2EZ",
+    fap_version="1.0",
+    fap_description="Back up your OWN car key fob / garage remote with UR2EZ Key: read it over SubGHz, see the protocol and FIXED vs ROLLING, save it named to SD as a stock .sub + .txt sidecar, list it under My Keys, rename saved backups live, and replay your own saved key with a double-OK. Your own keys only. The car immobilizer transponder is NOT backed up — a saved remote alone will not start a car whose immobilizer does not already know a key. Rolling codes will not work twice from one capture. Not tested on live hardware yet — use Demo first.",
+)
